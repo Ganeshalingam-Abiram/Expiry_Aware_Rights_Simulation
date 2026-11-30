@@ -1,0 +1,5 @@
+policy,simulation_days,total_rights,total_renewals,expired_rights,total_expired_days,total_downtime,availability,criticality_weighted_downtime,total_cost,seed
+reactive,100,100,305,100,309,309,0.9691,160.73,305.0,42
+fixed_threshold,100,100,364,0,0,0,1.0,0.0,364.0,42
+risk_based,100,100,461,0,0,0,1.0,0.0,461.0,42
+capacity_aware,100,100,364,0,0,0,1.0,0.0,364.0,42

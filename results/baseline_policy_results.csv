@@ -1,0 +1,5 @@
+policy,simulation_days,total_rights,total_renewals,total_expired_days,total_downtime,total_cost
+reactive,100,100,300,300,300,300.0
+fixed_threshold,100,100,385,0,0,385.0
+risk_based,100,100,480,0,0,480.0
+capacity_aware,100,100,385,0,0,385.0
